@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Current learning map</title>
+  <desc id="desc">Three connected field-note columns group web foundations, programming languages, and AI topics.</desc>
+  <rect width="1200" height="300" rx="18" fill="#f4f1ea"/><path d="M48 42h1104M48 258h1104" stroke="#d7d2c8"/>
+  <text x="58" y="80" fill="#7657ad" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" letter-spacing="3">A WORKING MAP  /  TOOLS &amp; TOPICS</text>
+  <path d="M92 137h1012" stroke="#bbb5ad" stroke-width="2"/>
+  <g fill="#f4f1ea" stroke-width="3"><circle cx="160" cy="137" r="8" stroke="#7657ad"/><circle cx="554" cy="137" r="8" stroke="#315f91"/><circle cx="950" cy="137" r="8" stroke="#7657ad"/></g>
+  <text x="92" y="184" fill="#7657ad" font-family="Arial,Helvetica,sans-serif" font-size="32" font-weight="700" letter-spacing="2">01  /  WEB</text>
+  <text x="92" y="225" fill="#19191f" font-family="Arial,Helvetica,sans-serif" font-size="46">HTML  ·  CSS</text>
+  <text x="486" y="184" fill="#315f91" font-family="Arial,Helvetica,sans-serif" font-size="32" font-weight="700" letter-spacing="2">02  /  LANGUAGES</text>
+  <text x="486" y="225" fill="#19191f" font-family="Arial,Helvetica,sans-serif" font-size="46">Python  ·  Java</text>
+  <text x="882" y="184" fill="#7657ad" font-family="Arial,Helvetica,sans-serif" font-size="32" font-weight="700" letter-spacing="2">03  /  EXPLORING</text>
+  <text x="882" y="225" fill="#19191f" font-family="Arial,Helvetica,sans-serif" font-size="44">AI  ·  ML</text>
+  <text x="1050" y="285" fill="#605c66" font-family="Arial,Helvetica,sans-serif" font-size="13" letter-spacing="2">IN PROGRESS</text>
+</svg>

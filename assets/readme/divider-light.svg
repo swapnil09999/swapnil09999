@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="64" viewBox="0 0 1200 64" role="img" aria-labelledby="title">
+  <title id="title">Field notes section divider</title>
+  <path d="M12 32h510m166 0h500" stroke="#d7d2c8"/>
+  <path d="M600 10 622 32 600 54 578 32z" fill="none" stroke="#7657ad" stroke-width="2"/>
+  <circle cx="600" cy="32" r="4" fill="#315f91"/>
+  <path d="M528 28v8m144-8v8" stroke="#315f91"/>
+</svg>

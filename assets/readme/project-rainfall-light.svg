@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Rainfall Data Analysis</title>
+  <desc id="desc">An editorial project card with a rainfall line plot and measured data points.</desc>
+  <rect width="1200" height="360" rx="18" fill="#f4f1ea"/><path d="M30 30h1140v300H30z" fill="none" stroke="#d7d2c8"/>
+  <path d="M62 64v18m0-9h18" stroke="#7657ad" stroke-width="2"/>
+  <text x="96" y="80" fill="#7657ad" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" letter-spacing="3">01  /  DATA STUDY</text>
+  <text x="62" y="164" fill="#19191f" font-family="Arial,Helvetica,sans-serif" font-size="58" font-weight="700" letter-spacing="-2">Rainfall Data Analysis</text>
+  <text x="64" y="216" fill="#4d4a52" font-family="Arial,Helvetica,sans-serif" font-size="40">Exploring rainfall data for patterns</text>
+  <text x="64" y="260" fill="#4d4a52" font-family="Arial,Helvetica,sans-serif" font-size="40">and trends.</text>
+  <text x="64" y="316" fill="#315f91" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" letter-spacing="2">PYTHON</text>
+  <text x="220" y="316" fill="#89838b" font-family="Arial,Helvetica,sans-serif" font-size="30">/</text>
+  <text x="246" y="316" fill="#4d4a52" font-family="Arial,Helvetica,sans-serif" font-size="30">DATA ANALYSIS</text>
+  <g transform="translate(785 78)">
+    <path d="M0 204h350M0 154h350M0 104h350M0 54h350" stroke="#d7d2c8" stroke-dasharray="3 9"/>
+    <path d="M14 190 74 144 128 161 187 92 244 117 321 42" fill="none" stroke="#7657ad" stroke-width="4"/>
+    <path d="M14 190 74 144 128 161 187 92 244 117 321 42 321 204H14z" fill="#7657ad" opacity=".09"/>
+    <g fill="#f4f1ea" stroke="#315f91" stroke-width="4"><circle cx="14" cy="190" r="7"/><circle cx="74" cy="144" r="7"/><circle cx="128" cy="161" r="7"/><circle cx="187" cy="92" r="7"/><circle cx="244" cy="117" r="7"/><circle cx="321" cy="42" r="7"/></g>
+    <text x="0" y="239" fill="#605c66" font-family="Arial,Helvetica,sans-serif" font-size="18" letter-spacing="2">OBSERVE  /  COMPARE  /  LEARN</text>
+  </g>
+</svg>

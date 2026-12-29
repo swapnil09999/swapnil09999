@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="180" viewBox="0 0 1200 180" role="img" aria-labelledby="title desc">
+  <title id="title">Keep learning. Keep building.</title>
+  <desc id="desc">A closing field note with a quiet orbit motif and the portfolio's initials.</desc>
+  <rect width="1200" height="180" rx="18" fill="#09090d"/>
+  <path d="M32 30h1136M32 150h1136" stroke="#292831"/>
+  <text x="58" y="78" fill="#f5f4fb" font-family="Arial,Helvetica,sans-serif" font-size="38" font-weight="700">Keep learning. Keep building.</text>
+  <text x="60" y="118" fill="#a09eae" font-family="Arial,Helvetica,sans-serif" font-size="28">Swapnil Karangale  /  Computer Science Student</text>
+  <g transform="translate(1078 90)" fill="none" stroke="#a78bfa"><circle r="38" stroke-dasharray="2 8"/><ellipse rx="58" ry="22" transform="rotate(-32)" stroke="#60a5fa"/><circle r="13"/></g>
+  <circle cx="1078" cy="90" r="4" fill="#60a5fa"/>
+  <text x="1114" y="132" fill="#a09eae" font-family="Arial,Helvetica,sans-serif" font-size="14" letter-spacing="2">SK.</text>
+</svg>
